@@ -1,30 +1,15 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="th">
+
 <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LPHO BMD : V.690331</title>
-  <style>
-    .responsive-iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      bottom: 0;
-      right: 0;
-      width: 100vw;
-      height: 100vh;
-      border: none;
-    }
-  </style>
+  <meta charset="UTF-8" <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LPHO BMD | V.690331</title>
 </head>
+
 <body>
-  <div> 
-    <iframe id="myframe" class="responsive-iframe" src="https://script.google.com/macros/s/AKfycbyPiz2Ql0nIPvzOI3Cvd0YT0xFBXTo-YVhr0sPM-NSmMTIv0i8DBRZGxfJhJZ6BS9K8/exec" allowFullScreen></iframe>
-  </div>
-  <script>
-    const apps = new URL(window.location);
-    const formUrl = apps.searchParams.get('apps');
-    const url = decodeURIComponent(formUrl)
-          document.getElementById('myframe').src = url
-  </script>
+  <iframe style="height: 100vh;"
+    src="https://script.google.com/macros/s/AKfycbyPiz2Ql0nIPvzOI3Cvd0YT0xFBXTo-YVhr0sPM-NSmMTIv0i8DBRZGxfJhJZ6BS9K8/exec"
+    frameborder="0" width="100%" height="100%"></iframe>
 </body>
+
 </html>
